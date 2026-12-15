@@ -1,3 +1,5 @@
+CONNECT user1/User1_123;
+
 CREATE TABLE Shipments_LOG (
     LogID      NUMBER(10) PRIMARY KEY,
     ShipmentID NUMBER(10) NOT NULL,

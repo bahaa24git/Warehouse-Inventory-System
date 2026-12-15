@@ -1,4 +1,5 @@
--- Run as User 1 after loading the sample shipments and marking the legacy item discontinued.
+CONNECT user1/User1_123;
+
 SET SERVEROUTPUT ON
 
 DECLARE
@@ -6,13 +7,13 @@ DECLARE
 BEGIN
     FOR shipment IN (
         SELECT i.Name AS ItemName,
-               i.Category,
-               s.Name AS SupplierName,
-               sh.ShipDate,
-               sh.Quantity,
-               sh.TotalCost,
-               i.IsDiscontinued,
-               i.StockQuantity
+            i.Category,
+            s.Name AS SupplierName,
+            sh.ShipDate,
+            sh.Quantity,
+            sh.TotalCost,
+            i.IsDiscontinued,
+            i.StockQuantity
         FROM Shipments sh
         JOIN Items i ON i.ItemID = sh.ItemID
         JOIN Suppliers s ON s.SupplierID = sh.SupplierID

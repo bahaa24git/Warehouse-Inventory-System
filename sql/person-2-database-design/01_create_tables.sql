@@ -1,3 +1,5 @@
+CONNECT user1/User1_123;
+
 CREATE TABLE Items (
     ItemID         NUMBER(10) PRIMARY KEY,
     Item_Name           VARCHAR2(100) NOT NULL,
