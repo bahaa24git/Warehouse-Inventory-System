@@ -9,7 +9,7 @@ CREATE TABLE Items (
 
 CREATE TABLE Suppliers (
     SupplierID NUMBER(10) PRIMARY KEY,
-    Name       VARCHAR2(100) NOT NULL,
+    Suppliers_Name       VARCHAR2(100) NOT NULL,
     Phone      VARCHAR2(20) NOT NULL UNIQUE
 );
 
