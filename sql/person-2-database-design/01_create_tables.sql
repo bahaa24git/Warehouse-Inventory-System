@@ -1,6 +1,6 @@
 CREATE TABLE Items (
     ItemID         NUMBER(10) PRIMARY KEY,
-    Name           VARCHAR2(100) NOT NULL,
+    Item_Name           VARCHAR2(100) NOT NULL,
     Category       VARCHAR2(50) NOT NULL,
     UnitCost       NUMBER(10,2) NOT NULL CHECK (UnitCost > 0),
     StockQuantity  NUMBER(10) DEFAULT 0 NOT NULL CHECK (StockQuantity >= 0),
@@ -9,7 +9,7 @@ CREATE TABLE Items (
 
 CREATE TABLE Suppliers (
     SupplierID NUMBER(10) PRIMARY KEY,
-    Suppliers_Name       VARCHAR2(100) NOT NULL,
+    Supplier_Name       VARCHAR2(100) NOT NULL,
     Phone      VARCHAR2(20) NOT NULL UNIQUE
 );
 
