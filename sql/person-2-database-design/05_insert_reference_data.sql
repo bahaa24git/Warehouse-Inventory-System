@@ -1,4 +1,4 @@
-CONNECT user1/User1_123;
+CONNECT user1/User1_123@localhost:1521/FREEPDB1;
 
 INSERT INTO Items VALUES (items_seq.NEXTVAL, 'Barcode Scanner', 'Electronics', 85.50, 40, 0);
 INSERT INTO Items VALUES (items_seq.NEXTVAL, 'USB-C Cable (1m)', 'Electronics', 4.25, 15, 0);

@@ -1,4 +1,4 @@
-CONNECT user1/User1_123;
+CONNECT user1/User1_123@localhost:1521/FREEPDB1;
 
 CREATE OR REPLACE TRIGGER trg_shipments_log
 AFTER INSERT OR UPDATE ON Shipments

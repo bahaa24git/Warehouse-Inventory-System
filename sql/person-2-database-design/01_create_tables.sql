@@ -1,4 +1,4 @@
-CONNECT user1/User1_123;
+CONNECT user1/User1_123@localhost:1521/FREEPDB1;
 
 CREATE TABLE Items (
     ItemID         NUMBER(10) PRIMARY KEY,

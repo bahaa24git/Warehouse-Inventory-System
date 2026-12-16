@@ -1,12 +1,12 @@
--- Run as USER1 on the warehouse database connection.
+CONNECT USER1/User1_123@localhost:1521/FREEPDB1;
 
 CREATE OR REPLACE VIEW V_Shipments_DETAILS AS
 SELECT sh.ShipmentID,
     sh.ItemID,
-    i.Name AS ItemName,
+    i.Item_Name AS ItemName,
     i.Category,
     sh.SupplierID,
-    s.Name AS SupplierName,
+    s.Supplier_Name AS SupplierName,
     sh.ShipDate,
     sh.Quantity,
     sh.TotalCost

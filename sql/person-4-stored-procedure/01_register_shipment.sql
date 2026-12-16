@@ -1,4 +1,4 @@
-CONNECT user1/User1_123;
+CONNECT user1/User1_123@localhost:1521/FREEPDB1;
 
 CREATE OR REPLACE PROCEDURE REGISTER_SHIPMENT (
     p_ItemID     IN NUMBER,
@@ -44,3 +44,4 @@ BEGIN
     where ItemID = p_ItemID;
     DBMS_OUTPUT.PUT_LINE('Shipment registered successfully.');
 END REGISTER_SHIPMENT;
+/

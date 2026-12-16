@@ -47,7 +47,7 @@ warehouse-inventory/
 | Column         | Description                      |
 | -------------- | -------------------------------- |
 | ItemID         | Primary key                      |
-| Name           | Item name                        |
+| Item_Name      | Item name                        |
 | Category       | Item category                    |
 | UnitCost       | Cost per unit                    |
 | StockQuantity  | Available stock                  |
@@ -58,7 +58,7 @@ warehouse-inventory/
 | Column     | Description           |
 | ---------- | --------------------- |
 | SupplierID | Primary key           |
-| Name       | Supplier name         |
+| Supplier_Name | Supplier name         |
 | Phone      | Supplier phone number |
 
 ### Shipments

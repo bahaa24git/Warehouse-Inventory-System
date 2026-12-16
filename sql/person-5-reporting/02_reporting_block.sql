@@ -1,4 +1,4 @@
--- Run as USER1 after loading the project shipments and marking the legacy item discontinued.
+CONNECT USER1/User1_123@localhost:1521/FREEPDB1;
 
 SET SERVEROUTPUT ON
 
@@ -6,9 +6,9 @@ DECLARE
     v_item_state VARCHAR2(17);
 BEGIN
     FOR shipment IN (
-        SELECT i.Name AS ItemName,
+        SELECT i.Item_Name AS ItemName,
             i.Category,
-            s.Name AS SupplierName,
+            s.Supplier_Name AS SupplierName,
             sh.ShipDate,
             sh.Quantity,
             sh.TotalCost,
