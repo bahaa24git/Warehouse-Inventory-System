@@ -1,4 +1,4 @@
-CONNECT user1/User1_123;
+-- Run as USER1 after loading the project shipments and marking the legacy item discontinued.
 
 SET SERVEROUTPUT ON
 
