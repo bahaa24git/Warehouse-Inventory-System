@@ -1,0 +1,17 @@
+-- Run 00_setup.sql once as USER1 before the demos. USER2 needs direct UPDATE
+-- grants because it updates USER1's tables in its own session.
+-- PART (j): Open two independent SQL Developer sessions to FREEPDB1.
+-- Verify ShipmentID=1 exists and references ItemID=1 before starting.
+-- SESSION A: USER1/User1_123@localhost:1521/FREEPDB1
+--   UPDATE Shipments SET Quantity=Quantity+1 WHERE ShipmentID=1;
+--   -- Do NOT COMMIT.
+-- SESSION B: USER2/User2_New2026@localhost:1521/FREEPDB1
+--   UPDATE USER1.Items SET StockQuantity=StockQuantity+1 WHERE ItemID=1;
+--   -- Do NOT COMMIT.
+-- SESSION A now runs (waits for SESSION B):
+--   UPDATE Items SET StockQuantity=StockQuantity+1 WHERE ItemID=1;
+-- SESSION B now runs (creates cycle; expect ORA-00060):
+--   UPDATE USER1.Shipments SET Quantity=Quantity+1 WHERE ShipmentID=1;
+-- Oracle detects the deadlock and reports ORA-00060 to one statement.
+-- SESSION B: ROLLBACK; SESSION A's waiting statement can finish; then COMMIT/ROLLBACK.
+-- Do not run these steps in a single session.
