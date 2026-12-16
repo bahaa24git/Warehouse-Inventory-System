@@ -1,4 +1,4 @@
-CONNECT user1/User1_123;
+-- Run as USER1 on the warehouse database connection.
 
 CREATE OR REPLACE VIEW V_Shipments_DETAILS AS
 SELECT sh.ShipmentID,
