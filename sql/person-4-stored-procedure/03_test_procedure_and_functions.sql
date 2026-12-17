@@ -7,6 +7,8 @@ CONNECT USER1/User1_123@localhost:1521/FREEPDB1;
 
 SET SERVEROUTPUT ON
 SET LINESIZE 150
+-- Treat '&' in 'Alexandria Office & Supply' as text, not a substitution variable.
+SET DEFINE OFF
 
 PROMPT ===== Stock before registering shipments =====
 SELECT ItemID, Item_Name, StockQuantity, IsDiscontinued FROM Items ORDER BY ItemID;
