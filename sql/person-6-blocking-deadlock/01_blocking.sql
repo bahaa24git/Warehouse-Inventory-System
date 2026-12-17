@@ -8,7 +8,7 @@
 -- Leave the transaction uncommitted.
 --
 -- SESSION B: connect as USER2/User2_New2026@localhost:1521/FREEPDB1, then run:
---   UPDATE Shipments SET Quantity=Quantity+2 WHERE ShipmentID=1;
+--   UPDATE USER1.Shipments SET Quantity=Quantity+2 WHERE ShipmentID=1;
 -- This statement should wait. Leave it waiting.
 --
 -- SESSION C: connect as MANAGER_USER/Manager123@localhost:1521/FREEPDB1,
